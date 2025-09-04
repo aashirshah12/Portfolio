@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syed Aashir Ali | Web Developer </title>
+    <!--Favicon-->
+    <link rel="icon" type="image/png" href="Pictures/Avator.png">
+    <!--CSS Links-->
+    <link rel="stylesheet" href="CSS/style.css">
+    <!--Responsive Link-->
+    <link rel="stylesheet" href="CSS/responsive.css">
+    <!--Icons Png-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!---- Hero Animated Particles-->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <!-- Google Fonts Link -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Inter:wght@400;500&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <!--Header-->
+    <header>
+        <div class="logo">
+            <img src="Pictures/Avator.png" alt="Avator" ">
+    </div>
+
+
+    <!-- Hamburger Icon -->
+  <div class=" menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <nav>
+
+            <ul class=" nav-links">
+                <a href="#hero">Home</a>
+                <a href="#about">About Me</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                <button id="mode-toggle" class="mode-toggle">☀️</button>
+            </ul>
+        </nav>
+    </header>
+    <!-- Hero Section -->
+    <section class="hero" id="hero" data-aos="fade-up">
+        <!-- Particles Background -->
+        <div id="particles-js"></div>
+
+        <div class="hero-content">
+            <h2>cout << " Hello, this is " ;</h2>
+                    <h1>Syed Aashir Ali</h1>
+                    <p>I'm a <span id="typed-text"></span></p>
+                    <a href="#contact" class="btn">🚀 Get Connected!!</a>
+                    <!--Social Links-->
+                    <div class="social-links">
+                        <a href="https://github.com/settings/profile" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/syed-aashir-ali-88367b359?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                            target="_blank">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://www.instagram.com/tech_aashir?igsh=MWYxNHRjM3g5Ymt6bQ==" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@aashir_dev?_t=ZN-8zAhYQBZ3iA&_r=1" target="_blank">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+        </div>
+    </section>
+    <!--About Session-->
+    <section class="about-section" id="about" data-aos="fade-up">
+        <div class="about-text">
+            <h2>About Me</h2>
+            <p>Hi! I'm <strong>Syed Aashir Ali</strong>, a
+                passionate Web Developer creating responsive,
+                user-friendly web applications
+                I work with <b>HTML,CSS,Javascript</b> to
+                built functional solutions</p>
+
+            <p>I also have experience with <b>C++</b>. and <b>Java</b>.</p>
+
+            <p>I'm driven by clean UI design, great user experiences,
+                and continuous learning. Currently, I'm learning <b>Fronted Framework,
+                    Backend</b>, and <b>Database</b>.</p>
+
+            <a href="Html/CV.html" class="btn">📄Resume</a>
+        </div>
+        <div class="about-img">
+            <img src="Pictures/My-pica.png" alt="My Photo">
+        </div>
+    </section>
+    <!--Languages-->
+    <section class="skills-section" id="skills" data-aos="fade-up">
+        <h2>Languages</h2>
+
+        <div class="skill">
+            <div class="skill-name">HTML</div>
+            <div class="skill-bar">
+                <div class="skill-level" style="--level: 99%;"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-name">CSS</div>
+            <div class="skill-bar">
+                <div class="skill-level" style="--level: 88%;"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-name">Javascript</div>
+            <div class="skill-bar">
+                <div class="skill-level" style="--level: 85%;"></div>
+            </div>
+        </div>
+
+        <br>
+        <div class="skill">
+            <div class="skill-name">C++</div>
+            <div class="skill-bar">
+                <div class="skill-level" style="--level: 75%;"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-name">WordPress</div>
+            <div class="skill-bar">
+                <div class="skill-level" style="--level: 85%;"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-name">React.js</div>
+            <div class="skill-bar">
+                <div class="skill-level" style="--level: 70%;"></div>
+            </div>
+        </div>
+
+    </section>
+    <!--Skills-->
+    <section class="skills" data-aos="fade-up">
+        <h2>Skills</h2>
+        <div class="skill-card">Front-End: HTML,CSS,JavaScript</div>
+        <div class="skill-card">Languages: C++</div>
+        <div class="skill-card">Tools: Git,VS Code,XAMPP</div>
+    </section>
+    <!--Projects-->
+    <section id="projects" data-aos="fade-up">
+        <h2>Projects</h2>
+
+        <div class="projects-container">
+            <div class="project-card">
+                <img src="Pictures/Calculator.jpg" alt="Calculator">
+                <h3>Calculator</h3>
+                <p>A simple and interactive calculator built using HTML, CSS,
+                    and JavaScript. This project allows users to perform basic arithmetic operations
+                    such as addition, subtraction, multiplication,and division.</p>
+                <div class="tech-stack">
+                    <span>HTML</span> <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+                <a href="https://aashirshah12.github.io/Calculator/" target="_blank">Visit</a>
+                <a href="https://github.com/aashirshah12/Calculator" src="Pictures/Github.png"
+                    target="_blank">GitHub</a>
+
+            </div>
+            <div class="project-card">
+                <img src="Pictures/Quiz.jpg" alt="Quiz">
+                <h3>Quiz App</h3>
+                <p>An interactive Quiz Application developed using HTML,
+                    CSS, and JavaScript.The app allows users
+                    to attempt multiple-choice questions
+                    and instantly see their results.</p>
+                <div class="tech-stack">
+                    <span>HTML</span> <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+                <a href="https://aashirshah12.github.io/Quiz/" target="_blank">Visit</a>
+                <a href="https://github.com/aashirshah12/Quiz" src="Pictures/Github.png" target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="Pictures/To Do List.jpg" alt="To Do List">
+                <h3>To Do List</h3>
+                <p>A simple and efficient To-Do List Application built using HTML, CSS, and JavaScript.
+                    The app helps users organize daily tasks by adding, marking, and deleting them.</p>
+                <div class="tech-stack">
+                    <span>HTML</span> <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+                <a href="https://aashirshah12.github.io/To-Do-List/" target="_blank">Visit</a>
+                <a href="https://github.com/aashirshah12/To-Do-List" src="Pictures/Github.png"
+                    target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="Pictures/Digital Clock.jpg" alt="Digital">
+                <h3>Clock Stop Watch Timer</h3>
+                <p>A multi-functional time management application built using HTML, CSS, and JavaScript.
+                    It includes a Digital Clock, Stopwatch, and Countdown
+                    Timer — all in one simple interface.</p>
+                <div class="tech-stack">
+                    <span>HTML</span> <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+                <a href="https://aashirshah12.github.io/Clock-StopWatch-Timer/" target="_blank">Visit</a>
+                <a href="https://github.com/aashirshah12/Clock-StopWatch-Timer" src="Pictures/Github.png"
+                    target="_blank">GitHub</a>
+            </div>
+            <div class="project-card">
+                <img src="Pictures/Weather.jpg" alt="Weather">
+                <h3>Weather App</h3>
+                <p>A Weather Application developed using HTML, CSS, and JavaScript
+                    with OpenWeather API integration. This app allows users to search
+                    for any city and get real-time weather updates including temperature,
+                    humidity, and conditions.</p>
+                <div class="tech-stack">
+                    <span>HTML</span> <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+                <a href="https://aashirshah12.github.io/Weather-App/" target="_blank">Visit</a>
+                <a href="https://github.com/aashirshah12/Weather-App" src="Pictures/Github.png"
+                    target="_blank">GitHub</a>
+            </div>
+        </div>
+    </section>
+    <!--Technology Section-->
+    <section class="tech-section" data-aos="fade-up">
+        <h2>Technologies I Use</h2>
+        <br>
+        <div class="tech-icons">
+            <img src="Pictures/c++.png" alt="C++">
+            <img src="Pictures/html png.png" alt="HTML">
+            <img src="Pictures/css png.png" alt="CSS">
+            <img src="Pictures/js png.png" alt="JavaScript">
+            <img src="Pictures/react png.png" alt="React">
+            <img src="Pictures/download.png" alt="WordPress">
+        </div>
+    </section>
+    <!--Certificate section-->
+    <section class="certifications" data-aos="fade-up">
+        <h2>Certifications</h2>
+        <div class="cert-container">
+            <div class="cert-card">
+                <div class="cert-icon">💻</div>
+                <h3>WordPress</h3>
+                <p>UET Lahore</p>
+                <a href="Pictures/WordPress.jpg" target="_blank">View Credential</a>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon">💻</div>
+                <h3>JavaScript</h3>
+                <p>W3 Schools</p>
+                <a href="Pictures/Javascript.jpg" target="_blank">View Credential</a>
+            </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact" data-aos="fade-up">
+        <h2 class="contact-title">getInTouch();</h2>
+        <br>
+        <br>
+        <p class="contact-subtitle">
+            Have an idea or a bug to squash? I’m all ears!
+        </p>
+
+        <form id="contactForm" class="contact-form">
+            <input type="text" id="name" placeholder="Your Name" required />
+            <input type="email" id="email" placeholder="Your Email" required />
+            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+
+        <!-- Success Message -->
+        <p id="successMessage" style="display:none; color:#00ffcc; margin-top:15px;">
+            ✅ Message Sent Successfully!
+        </p>
+    </section>
+    <!-- Footer Section -->
+    <!-- Footer Section -->
+    <footer id="footer">
+        <div class="footer-container">
+            <!-- Left Side Avatar -->
+            <div class="footer-avatar">
+                <img src="Pictures/Signature.png" alt="Profile Avatar" />
+            </div>
+
+            <!-- Right Side Content -->
+            <div class="footer-content">
+                <h2 class="footer-title">getInTouch();</h2>
+
+                <!-- Social Media Links -->
+                <div class="footer-socials">
+                    <a href="https://github.com/settings/profile" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/syed-aashir-ali-88367b359?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://www.instagram.com/tech_aashir?igsh=MWYxNHRjM3g5Ymt6bQ==" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+
+                <!-- Copyright -->
+                <p class="footer-copy">© 2025 Syed Aashir Ali</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Font Awesome for Icons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <!-- Libraries -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!--Links-->
+    <script src="Javascript/Humburger.js"></script>
+    <script src="Javascript/Header.js"></script>
+    <script src="Javascript/Hero Section.js"></script>
+    <script src="Javascript/Languages.js"></script>
+    <script src="Javascript/Contact.js"></script>
+</body>
+
+</html>
